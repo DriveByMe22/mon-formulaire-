@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drive By Me - Convoyage Automobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-black via-gray-900 to-gray-800 text-white">
+  <header class="container mx-auto px-6 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <svg width="56" height="56" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="rounded-md">
+        <rect x="2" y="2" width="96" height="96" rx="12" fill="#0b0b0b" stroke="#9ca3af" stroke-width="2"/>
+        <path d="M18 62 L34 38 L60 38 L82 62" stroke="#e11d48" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="30" cy="70" r="6" fill="#111" stroke="#9ca3af"/>
+        <circle cx="70" cy="70" r="6" fill="#111" stroke="#9ca3af"/>
+      </svg>
+      <div>
+        <div class="font-bold text-lg">Drive By Me</div>
+        <div class="text-xs text-gray-400">Mr SALMI Yacine</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-6 pb-16">
+    <section class="grid md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <h1 class="text-4xl font-extrabold mb-4">Convoyage automobile professionnel partout en France</h1>
+        <p class="text-gray-300 mb-6">Livraison VL &amp; PL — Ponctualité · Sécurité · Professionnalisme</p>
+        <div class="flex gap-3">
+          <a href="#devis" class="px-5 py-3 rounded-lg bg-gradient-to-r from-gray-700 to-gray-600 border border-gray-500 shadow">Devis</a>
+          <a href="#contact" class="px-5 py-3 rounded-lg border border-gray-600 hover:bg-gray-700">Contact</a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="w-full rounded-2xl overflow-hidden shadow-xl border border-gray-700">
+          <div class="bg-[url('https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1400&auto=format&fit=crop')] bg-cover bg-center h-72 md:h-96 filter grayscale opacity-90"></div>
+        </div>
+        <div class="absolute bottom-4 right-4 bg-black/60 px-3 py-2 rounded text-xs border border-gray-600">VL &amp; PL · Toute la France</div>
+      </div>
+    </section>
+
+    <section id="services" class="py-12">
+      <h2 class="text-2xl font-bold mb-4">Nos services</h2>
+      <ul class="list-disc list-inside text-gray-300">
+        <li>Convoyage VN/VL (voitures particulières)</li>
+        <li>Convoyage PL (poids lourds, utilitaires)</li>
+        <li>Transports sécurisés sur rendez-vous</li>
+        <li>Accompagnement administratif et remise des documents</li>
+      </ul>
+    </section>
+
+    <section id="a-propos" class="py-12">
+      <h2 class="text-2xl font-bold mb-4">À propos</h2>
+      <p class="text-gray-300">Drive By Me est une auto-entreprise spécialisée dans le convoyage de véhicules sur tout le territoire français. Responsable: Mr SALMI Yacine.</p>
+    </section>
+
+    <section id="contact" class="py-12">
+      <h2 class="text-2xl font-bold mb-4">Contact</h2>
+      <p class="mb-2"><strong>Téléphone:</strong> 07.69.82.48.46</p>
+      <p class="mb-2"><strong>Email:</strong> <a href="mailto:yacine.salmi@outlook.com" class="text-red-400 hover:underline">yacine.salmi@outlook.com</a></p>
+      <p class="text-sm text-gray-400">Opération dans toute la France · Assurance et professionnalisme</p>
+    </section>
+
+    <section id="devis" class="py-12">
+      <h2 class="text-2xl font-bold mb-4">Demande de devis</h2>
+     <form action="https://formsubmit.co/yacine.salmi@outlook.com" method="POST">
+        <input type="text" placeholder="Nom" class="px-3 py-2 rounded bg-gray-800 border border-gray-600"/>
+        <input type="text" placeholder="Téléphone" class="px-3 py-2 rounded bg-gray-800 border border-gray-600"/>
+        <input type="email" placeholder="Email" class="px-3 py-2 rounded bg-gray-800 border border-gray-600"/>
+        <select class="px-3 py-2 rounded bg-gray-800 border border-gray-600">
+          <option>VL</option>
+          <option>PL</option>
+          <option>VL + remorque</option>
+        </select>
+        <input type="text" placeholder="De (ville)" class="px-3 py-2 rounded bg-gray-800 border border-gray-600"/>
+        <input type="text" placeholder="À (ville)" class="px-3 py-2 rounded bg-gray-800 border border-gray-600"/>
+        <textarea placeholder="Détails" rows="4" class="md:col-span-2 px-3 py-2 rounded bg-gray-800 border border-gray-600"></textarea>
+        <button type="submit" class="md:col-span-2 px-4 py-2 rounded bg-gradient-to-r from-gray-700 to-gray-600 border border-gray-500">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-800 py-6">
+    <div class="container mx-auto px-6 text-center text-sm text-gray-400">
+      © 2025 Drive By Me — Toute la France
+    </div>
+  </footer>
+</body>
+</html>
